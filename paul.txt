@@ -1,0 +1,214 @@
+
+
+Programming Language
+Javascript, Typescript, Python
+Web frameworks
+NextJS, ReactJS
+
+Mobile
+React Native
+Testing tools
+PyTest, Vitest, Cypress, Jest, Playwright
+Version Control
+Git
+Backend Integration
+Django, NodeJS, NextJS, NextJS, ExpressJS, 
+REST, GraphQL (Apollo)
+Database
+Postgresql, MySQL, MongoDB, Redis
+Web Toolings
+Webpack, Vite, Docker
+Authentication
+JWT Auth, OAuth 2.0
+State Management
+React RTK, Zustand
+Paul
+Software Engineer
+Education
+University of Southeastern Philippines
+Bachelor of Science in Information 
+Technology
+June 2014 - September 2018
+Tech Stack
+Experience
+Lead Software Engineer
+Sep 2023 - Present
+ 
+●Mentor and guide junior developers, 
+providing expertise and support.
+●Collaborate with cross-functional teams 
+to ensure product deliverables are met.
+●Lead and monitor projects to completion.
+●Researching the latest frameworks, 
+techniques, best practices, and workflow 
+improvements for the team
+●Assessing and estimating client project 
+tech stack proposals
+●Develop single-page web applications 
+using web frameworks
+●Develop e-commerce web application
+●Designing codebase architecture
+●Maintaining & optimizing legacy project 
+codebases
+
+Software Engineer
+Jun 2021 - May 2023
+ 
+●Lead and monitor projects to completion.
+●Involved on project planning and code 
+architecture
+●Develop websites
+●Integration with financial third-party APIs 
+(Bayad Center, ECPay, Instapay)
+●Revamp existing software systems
+●Contribute to mobile banking and e-billing 
+software solutions
+●Develop onboarding features for a 
+property management web application
+
+ProjectsExperience
+Freelance Developer
+Jan 2018 - June 2021
+ 
+●Create custom software utilities for 
+clients
+●Deliver high-quality product 
+enhancements
+●Develop websites
+Hardware E-commerce Website
+An e-commerce website for a hardware store 
+with 100 branches all over the Philippines.
+●Responsible for leading the development 
+team, specifically providing technical 
+guidance to ensure quality and timely 
+delivery of features
+●Developed the backend side of the 
+application using Saleor, an e-commerce 
+platform powered by Python and Django
+●Developed the frontend side from scratch 
+using NextJS
+●Implemented highly customized features 
+to tailor to the client’s needs
+Financeable
+A system used by brokers in Australia that tracks 
+records of client’s information and credibility to 
+avail loans
+
+https://financeable.com.au
+●Responsible for leading the development 
+team based in the Philippines, specifically 
+providing technical guidance to ensure 
+quality and timely delivery of features
+●Responsible for maintaining both 
+frontend and backend applications.
+●Developed new features that caters to 
+multiple enterprise clients
+●Integrated APIs such as Equifax and Illion 
+for credit scores, Blueflag for vehicle 
+property data, Posthog for product 
+analytics and Sentry for error reporting
+●Wrote unit tests to ensure API endpoints 
+have full coverage of functions, ensuring 
+code reliability and maintainability.
+
+Projects
+Baiyarin
+Baiyarin is a wallet solution and online bills 
+payment platform that cater to payments for 
+Filipino individuals in a simple and secure way.
+●Responsible for leading the development, 
+maintaining both frontend and backend 
+applications, as well as integrations with 
+other internal applications
+●Integrated and migrated multiple API 
+integrations, as well as collaborate with 
+the API service providers
+●Provided technical support to clients and 
+fixed reported bugs
+●Refactored existing code to improve 
+performance
+DigiCOOP
+An e-wallet mobile banking and web application 
+where cooperative and its members can enjoy 
+an all in one e-wallet services such as bills 
+payment, bank transfer, cash-in and more.
+
+https://www.digicoop.ph/
+
+●Responsible for leading the development 
+team and developed API endpoints to 
+augment existing features and connect 
+with other internal applications
+●Fixed bugs that were reported by 
+customers
+●Refactored existing code to improve 
+performance
+TraxionPay
+A payment collection platform offering both 
+online and onsite payment facilities.
+●Responsible for maintaining the 
+application codebase
+●Ensured that all internal integrations work 
+without issue
+●Provided technical support to clients and 
+fixed reported bugs
+●Integrated new banking solutions to 
+enhance customer features
+●Revamped the API endpoints to a new 
+version
+Specialty Coffee Depot  E-commerce Website
+An e-commerce website that sells specialty 
+coffee beans.
+●Responsible for leading the development 
+team, specifically providing technical 
+guidance to ensure quality and timely 
+delivery of features
+●Developed the backend side of the 
+application using Saleor, an e-commerce 
+platform powered by Python and Django
+●Developed the frontend side from scratch 
+using NextJS
+●Provided technical support to the client 
+and suggested ways to improve their 
+process flow.
+●Implemented highly customized features 
+to tailor to the client’s needs
+
+Projects
+Poplar Homes
+Poplar Homes brings national property 
+management tools to over 8000 homeowners in 
+the US.
+
+https://www.poplarhomes.com/login
+
+●Responsible for maintaining the customer 
+facing applications
+●Iterated and developed cutting edge 
+onboarding features based on customer 
+metrics reported in Posthog
+●Fixed bugs that were reported by 
+customers
+●Provided technical support both to 
+customers and internal operations
+●Developed integrations with Salesforce 
+CRM
+CoopNET
+A network solution made specifically for financial 
+entities needing to connect with each other, with 
+banks, bancnet, e-wallets and remittance 
+centers.
+
+https://coopnet.online/
+
+●Developed and revamped the backend to 
+newer standards using NestJS
+●Wrote API endpoints both for third party 
+and internal integrations
+●Integrated Instapay and QRPH and 
+ensured PCI DSS compliance based on 
+their specifications
+●Provided integration support to the team 
+handling the physical teller machines
+●Integrated financial APIs for bills payment, 
+e-load, and bank transfers

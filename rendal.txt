@@ -1,0 +1,184 @@
+
+
+Programming Language
+Typescript, Python
+Version Control
+Git
+Backend Integration
+Django, NestJS ,Flask, REST
+Database
+Postgresql, MySQL, MSSQL, MariaDB
+
+Database Tools
+pgAdmin, MySQL Workbench, DBeaver,
+HeidiSQL, dbForge
+Web Toolings
+Docker
+Authentication
+JWT Auth, OAuth 2.0
+
+Jonas
+Database Engineer
+Education
+University of Southeastern Philippines
+Bachelor of Science in Information 
+Technology
+June 2014 - September 2021
+Tech Stack
+Experience
+Database  Engineer
+Nov 2023 - Present
+ 
+●Designed and optimized database 
+structures in collaboration with software 
+engineers, analysts, and stakeholders to 
+ensure efficiency and scalability.
+●Implemented best practices to maintain 
+data integrity, security, and performance 
+across all database operations.
+●Performed routine maintenance tasks, 
+including backups, indexing, and 
+performance tuning, to enhance system 
+reliability.
+●Monitored and optimized database 
+performance, proactively managing 
+capacity planning and troubleshooting 
+issues such as data corruption, 
+bottlenecks, and connectivity errors.
+●Developed, tested, and maintained 
+backup and disaster recovery plans to 
+minimize risks and ensure data availability.
+●Responded promptly to incidents, 
+reducing downtime and maintaining 
+business continuity.
+●Ensure data accuracy, consistency, and 
+reliability across multiple systems, 
+supporting seamless data integration.
+●Collaborated with cross-functional teams 
+to understand business requirements and 
+provide database solutions tailored to 
+operational needs.
+●Provided mentorship and technical 
+support to team members while 
+maintaining thorough documentation for 
+all database systems and procedures.
+.
+
+
+ProjectsExperience
+Software Developer
+Sep 2021 - Nov 2023
+ 
+●Developed and maintained RESTful APIs 
+to support web and mobile applications, 
+ensuring efficient data exchange.
+●Designed, optimized, and managed 
+database schemas, writing complex SQL 
+queries and stored procedures for data 
+processing.
+●Created and optimized stored 
+procedures to automate business logic, 
+improve performance, and reduce 
+redundant queries.
+●Integrated third-party APIs and external 
+services to enhance application 
+functionality.
+●Implemented authentication and 
+authorization mechanisms using 
+JWT/OAuth for secure API access.
+●Monitored and optimized database 
+performance, including indexing, query 
+optimization, and troubleshooting 
+bottlenecks.
+●Debugged and resolved backend issues 
+related to data consistency, 
+performance, and API failures.
+●Collaborated with frontend developers to 
+ensure seamless integration between the 
+UI and backend.
+●Maintained technical documentation for 
+APIs, database structures, and stored 
+procedures to support future 
+development
+TraxionPay
+A payment collection platform offering both 
+online and onsite payment facilities.
+https://www.traxionpay.com/ 
+●Developed and optimized backend 
+services for handling financial 
+transactions..
+●Designed and maintained database 
+schemas and stored procedures for 
+real-time transaction processing.
+●Ensured compliance with BSP regulations 
+and data privacy laws (e.g., RA 10173 - 
+Data Privacy Act).
+●Monitored and optimized transaction 
+processing performance, improving 
+query execution times and system 
+reliability.
+●Maintained technical documentation for 
+transaction APIs, security protocols, and 
+database workflows.
+
+Projects
+DigiCOOP
+An e-wallet mobile banking and web application 
+where cooperative and its members can enjoy 
+an all in one e-wallet services such as bills 
+payment, bank transfer, cash-in and more.
+
+https://www.digicoop.ph/
+
+●Developed and maintained API 
+integrations to retrieve, process, and 
+validate transaction data from the 
+fintech system.
+●Implemented real-time transaction 
+monitoring to track payments, refunds, 
+and chargebacks.
+●Monitored and debugged 
+transaction-related issues to ensure 
+seamless financial operations.
+CoopNET
+A network solution made specifically for financial 
+entities needing to connect with each other, with 
+banks, bancnet, e-wallets and remittance 
+centers.
+
+https://coopnet.online/
+
+●Developed and integrated APIs to process 
+real-time transaction data from the 
+fintech app into the project machine
+●Optimized database queries and stored 
+procedures to improve processing speed 
+and reliability.
+●Troubleshoot and resolve 
+transaction-related errors and system 
+performance issues.
+Robinsons Land Website
+Robinsons Land Corporation (RLC), one of the 
+Philippines’ leading real estate companies, is 
+involved in the development and operation of 
+shopping malls and hotels, and is also one of the 
+country’s most reputable developers of 
+mixed-use properties, office buildings, residential 
+condominiums, as well as land and residential 
+housing developments, including socialized 
+housing projects located in key cities and other 
+urban areas nationwide
+
+https://robinsonsland.com/
+
+●Monitored and maintained an existing 
+website, ensuring optimal performance 
+and uptime.
+●Performed routine checks and debugging 
+to resolve issues and improve system 
+stability.
+●Maintained technical documentation for 
+troubleshooting processes and system 
+configurations.
+●Provided support for client requests, 
+ensuring a smooth user experience

@@ -1,0 +1,120 @@
+
+
+ 
+Joshua Bariñan 
+Detail-oriented team player with strong organizational skills. Ability to handle 
+multiple projects simultaneously with a high degree of accuracy. 
+Purok San Antonio LTN, R 
+Castillo Agdao Proper, Davao 
+City, Philippines 
++639463356877 
+barinanjoshua@gmail.com 
+EXPERIENCE 
+AIMHI By Eve, Davao City, Philippines — Full-Stack Software 
+Engineer 
+September 2023 - Present (DevOps Consultant) 
+● Optimized database queries for improved query execution times, 
+ultimately enhancing application responsiveness. 
+● Increased website performance by optimizing front-end and back-end 
+code for faster loading times. 
+● Implemented version control practices using Git, ensuring effective 
+collaboration among team members while maintaining code integrity 
+throughout the development lifecycle. 
+● Ensured data security by implementing robust authentication and 
+authorization mechanisms on both client-side and server-side 
+applications. 
+● Created easy-to-use APIs for third-party integrations, enhancing the 
+functionality of existing applications without compromising on 
+performance or security. 
+       Additional Role: DevOps Engineer 
+● Currently managing and maintaining multiple servers using AWS, 
+ensuring high availability, scalability, and performance of 
+infrastructure. 
+Freelance — Full-Stack Software Engineer 
+August 2023  - December 2025 
+● Python Django engineer: Developed and maintained a Japanese 
+software solution designed for veterinary clinics. The platform 
+integrates appointment scheduling, electronic medical records, order 
+entry, and billing functionalities, enabling workflow visualization and 
+seamless service delivery. 
+●  Software Developer and Database Script Writer:  Contributed to the 
+development of software solutions and database scripts, 
+● Django and AWS Developer: Customizable workforce management 
+software for research sites. The platform precisely evaluates research 
+staff workloads. 
+TECH STACK 
+ 
+Python  ★★★★★ 
+Pandas  ★★★★★ 
+Numpy  ★★★★★ 
+Django  ★★★★★ 
+Flask  ★★★★★ 
+Fast API  ★★★★★ 
+OAuth 2.0              ★★★★★ 
+Celery      ★★★★★ 
+JWT        ★★★★★ 
+Swagger                ★★★★★ 
+Linux                      ★★★★★ 
+SSL/TLS                ★★★★★ 
+AWS EC2 ★★★★★ 
+AWS Amplify ★★★★★ 
+AWS LB  ★★★★☆ 
+AWS Route 53 ★★★★☆ 
+AWS RDS ★★★★★ 
+AWS S3  ★★★★★ 
+AWS VPC ★★★★★ 
+AWS CWA              ★★★★★ 
+Nginx  ★★★★☆ 
+Supervisor            ★★★★☆ 
+Tensorflow ★★★☆☆ 
+Javascript ★★★★☆ 
+Vue.js 3  ★★★★☆ 
+Pinia(Vuex) ★★★★☆ 
+NodeJs  ★★★☆☆ 
+
+● Azure Developer: Deployed and managed applications using Azure VM, 
+Azure Storage, and Azure AI for scalable solutions. 
+● AI Developer: Created custom AI-powered tools such as Quiz Generator, 
+Assignment Generator, Feedback Generator, and Lesson Planner. 
+● Stripe Integration: Implemented secure payment processing with 
+webhooks for subscription-based applications. 
+● CI/CD Engineer: Set up GitHub-based CI/CD pipelines for both frontend 
+and backend with separate development and staging environments, 
+ensuring faster deployments and higher reliability. 
+TraxionTech, Inc, Emerald 1600, Pasig City, Metro Manila 
+Philippines— Backend Software Engineer 
+July 2021 - September 2023 
+● Designed and developed scalable and efficient software solutions using 
+Python with Django Rest Framework. 
+● Constructed databases using MSSQL and MySQL, with a particular 
+focus on authentication, authorization, permissions, and transactions. 
+● Optimized systems to enhance performance, especially in the backend. 
+● Developed a next generation integration platform 
+EDUCATION 
+University of Southeastern Philippines, Davao City, Philippines— 
+Bachelor of Science in Information Technology  
+April 2014 - January 2021 
+NestJs  ★★★☆☆ 
+PHP  ★★★★☆ 
+Laravel  ★★★☆☆ 
+C++  ★★★☆☆ 
+Java  ★★★☆☆ 
+Directus ★★★★☆ 
+Supabase ★★★☆☆ 
+Firebase ★★★☆☆ 
+PostgreSQL ★★★★★ 
+MSSQL  ★★★★★ 
+MySQL  ★★★★★ 
+Sqlite3  ★★★★☆ 
+Docker  ★★★★★ 
+Git  ★★★★★ 
+GitHub Action      ★★★★★ 
+Bitbucket ★★★★★ 
+Pipelines ★★★★★ 
+CI/CD                   ★★★★★ 
+Stripe                      ★★★★☆ 
+Stripe Webhook ★★★★☆ 
+Azure VM              ★★★★☆ 
+Azure Storage      ★★★★☆ 
+Azure AI                 ★★★★☆ 
+ 
